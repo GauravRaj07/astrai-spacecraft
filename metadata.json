@@ -1,0 +1,6 @@
+{
+  "name": "ASTRAIS Spacecraft",
+  "description": "Hero section design for ASTRAIS - next-generation spacecraft, lunar logistics, and deep-space scientific exploration.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
